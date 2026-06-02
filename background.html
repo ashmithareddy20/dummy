@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image :url ("https://images.unsplash.com/photo-1710957987034-cea509422852?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+            background-size: cover;
+        }
+
+
+    </style>
+    <style> 
+        #google{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 50vh;
+        }
+    </style>
+
+    <style>
+        #container{
+            /* flex-wrap: wrap;
+            display: flex;
+            backgound-color: rgba(255, 255, 255, 0.5);
+            padding: 20px;
+            margin: 20px; */
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+                background-color: rgba(255, 255, 255, 0.5);
+                padding: 20px;
+                margin: 20px;
+
+
+        }
+        .item{
+            border: 2px solid black;
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            display: inline-block;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id ="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+
+    <div id="google">
+        <h1>Google</h1>
+    </div>
+
+
+</body>
+</html>
